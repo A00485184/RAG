@@ -1,0 +1,27 @@
+Question: What is Crosswalk guards?
+Answer: Crosswalk guards are appointed and employed to direct children crossing highways to or from school. They typically use a stop sign (paddle) to signal vehicles to stop, allowing students to cross safely. Drivers are required to obey their signals, and failure to comply can result in demerit points on a driver's record. Guards should ensure all traffic has stopped before allowing students to cross.
+
+Citations:
+[1] Page 0 of data\DH-Chapter2.pdf: "Nova Scotia Driver's Handbook - Chapter 2 (Excerpt) Crosswalk Guards: Crosswalk guards are appointed..."
+[2] Page 0 of data\DH-Chapter2.pdf: "closely enough to pose an immediate hazard. When turning left on a green signal, drivers must yield ..."
+[3] Page 0 of data\DH-Chapter2.pdf: "emergency vehicle with flashing lights. Drivers must slow down to 60 km/h or the posted speed limit ..."
+
+----------------------------------------
+Question: What to do if moving through an intersection with a green signal?
+Answer: When moving through an intersection with a green signal, drivers should proceed if it is safe to do so. However, they must yield the right of way to pedestrians in the crosswalk, including those using wheelchairs, and to other vehicles already in the intersection or approaching closely enough to pose an immediate hazard. If turning left on a green signal, drivers must yield to oncoming vehicles and any pedestrians in their path.
+
+Citations:
+[1] Page 0 of data\DH-Chapter2.pdf: "closely enough to pose an immediate hazard. When turning left on a green signal, drivers must yield ..."
+[2] Page 0 of data\DH-Chapter2.pdf: "Nova Scotia Driver's Handbook - Chapter 2 (Excerpt) Crosswalk Guards: Crosswalk guards are appointed..."
+[3] Page 0 of data\DH-Chapter2.pdf: "emergency vehicle with flashing lights. Drivers must slow down to 60 km/h or the posted speed limit ..."
+
+----------------------------------------
+Question: What to do when approached by an emergency vehicle?
+Answer: When approached by an emergency vehicle with flashing lights and sirens, drivers must move to the right edge or curb of the road and stop completely. Remain stopped until the emergency vehicle has passed or a peace officer directs you to move. In Nova Scotia, there is a "Move Over" law that requires drivers to slow down to 60 km/h or the posted speed limit when approaching a stopped emergency vehicle with flashing lights.
+
+Citations:
+[1] Page 0 of data\DH-Chapter2.pdf: "closely enough to pose an immediate hazard. When turning left on a green signal, drivers must yield ..."
+[2] Page 0 of data\DH-Chapter2.pdf: "emergency vehicle with flashing lights. Drivers must slow down to 60 km/h or the posted speed limit ..."
+[3] Page 0 of data\DH-Chapter2.pdf: "Nova Scotia Driver's Handbook - Chapter 2 (Excerpt) Crosswalk Guards: Crosswalk guards are appointed..."
+
+----------------------------------------
